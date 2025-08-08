@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* GitHub Design System - All colors MUST be HSL */
+
+@layer base {
+  :root {
+    /* GitHub color palette */
+    --background: 0 0% 100%;
+    --foreground: 213 18% 20%;
+
+    /* GitHub header colors */
+    --github-header: 210 12% 16%;
+    --github-header-foreground: 0 0% 100%;
+    
+    /* GitHub specific colors */
+    --github-canvas: 220 14% 96%;
+    --github-canvas-subtle: 220 14% 96%;
+    --github-border: 210 18% 87%;
+    --github-border-muted: 210 18% 87%;
+    
+    /* GitHub semantic colors */
+    --github-success: 137 72% 43%;
+    --github-success-foreground: 0 0% 100%;
+    --github-danger: 4 90% 58%;
+    --github-danger-foreground: 0 0% 100%;
+    --github-accent: 212 92% 45%;
+    --github-accent-foreground: 0 0% 100%;
+    
+    /* Standard shadcn mappings */
+    --card: 0 0% 100%;
+    --card-foreground: 213 18% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 18% 20%;
+
+    --primary: 210 12% 16%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 213 18% 20%;
+
+    --muted: 220 13% 91%;
+    --muted-foreground: 213 13% 50%;
+
+    --accent: 212 92% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 4 90% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 18% 87%;
+    --input: 210 18% 87%;
+    --ring: 212 92% 45%;
+
+    --radius: 6px;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* GitHub dark theme */
+    --background: 213 18% 12%;
+    --foreground: 213 27% 84%;
+
+    --github-header: 210 12% 8%;
+    --github-header-foreground: 213 27% 84%;
+    
+    --github-canvas: 213 18% 12%;
+    --github-canvas-subtle: 213 18% 15%;
+    --github-border: 213 13% 22%;
+    --github-border-muted: 213 13% 22%;
+    
+    --card: 213 18% 15%;
+    --card-foreground: 213 27% 84%;
+
+    --popover: 213 18% 15%;
+    --popover-foreground: 213 27% 84%;
+
+    --primary: 213 27% 84%;
+    --primary-foreground: 213 18% 12%;
+
+    --secondary: 213 18% 15%;
+    --secondary-foreground: 213 27% 84%;
+
+    --muted: 213 13% 22%;
+    --muted-foreground: 213 13% 65%;
+
+    --accent: 212 92% 60%;
+    --accent-foreground: 213 18% 12%;
+
+    --destructive: 4 90% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 213 13% 22%;
+    --input: 213 13% 22%;
+    --ring: 212 92% 60%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
